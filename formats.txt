@@ -350,6 +350,7 @@ Deark -- Information about supported formats
   - Supports MLDF (Mean Streets). Some files need a separate palette file.
   - Supports 1-8 bit paletted, 24-bit truecolor
   - Supports HAM6, HAM8, Halfbrite
+  - Supports DCTV images (experimental)
   - Supports color-keyed and bitmask transparency
   - Extract thumbnails from TINY chunks
   - Extract text from ANNO chunks (use -a)
@@ -941,6 +942,11 @@ in the readme file.)
 * ARC archive (module="arc")
   - Essentially all compression methods are supported, except for the PAK
     (NoGate) extensions.
+
+* ARC self-extracting archive - COM format (module="arc_sfx_com")
+  Currently, this module only supports some PKARC distribution files.
+  Some other ARC-SFX-COM files are handled by the "arc" module.
+  Some ARC-SFX-EXE files are hanled by the "exe" module.
 
 * ArcFS (module="arcfs")
 
